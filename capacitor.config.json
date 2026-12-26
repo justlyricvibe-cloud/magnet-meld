@@ -1,0 +1,8 @@
+{
+  "appId": "com.justlyricvibe.magnetmeld",
+  "appName": "MAGNET MELD",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
